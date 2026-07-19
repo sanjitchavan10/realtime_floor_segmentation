@@ -1,0 +1,16 @@
+# Training
+torch==2.3.1
+torchvision==0.18.1
+segmentation-models-pytorch==0.3.4
+datasets==2.19.1
+opencv-python==4.10.0.84
+pillow==10.3.0
+numpy==1.26.4
+tqdm==4.66.4
+matplotlib==3.9.0
+
+# Export / deployment
+onnx==1.16.1
+onnxruntime==1.18.0
+openvino==2024.3.0
+nncf==2.11.0

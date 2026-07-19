@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+models/256px/checkpoint.pth
+models/384px/checkpoint.pth
+outputs/*
+!outputs/.gitkeep
+*.mp4
+*.avi
+!samples/new_floor_video.mp4
+samples/new_floor_photos/
+.ipynb_checkpoints/

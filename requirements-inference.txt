@@ -1,0 +1,7 @@
+# Minimal install for running inference only (inference.py, inference_visualize.py,
+# benchmark.py) against the already-trained, already-quantized models in models/.
+# Skips torch/torchvision/training dependencies entirely -- if you just want to see
+# the model work, this installs much faster than the full requirements.txt.
+opencv-python==4.10.0.84
+numpy==1.26.4
+openvino==2024.3.0
